@@ -14,8 +14,11 @@ de prevenção.
 - Medusa
 
 ## 🎯 Objetivo
-Desenvolver minhas habilidades e compartilhar
-este projeto no GitHub.
+- Compreender ataques de força bruta em diferentes serviços (FTP, Web, SMB);
+- Utilizar o Kali Linux e o Medusa para auditoria de segurança em ambiente controlado;
+- Documentar processos técnicos de forma clara e estruturada;
+- Reconhecer vulnerabilidades comuns e propor medidas de mitigação;
+- Utilizar o GitHub como portfólio técnico para compartilhar documentação e evidências.
 
 ## 👨‍💻 Autor
 Desenvolvido por Claudio Salve.
