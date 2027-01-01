@@ -31,6 +31,7 @@ de prevenção.
 - Auditar um servidor Ftp visando identificar sua vulnerabilidade:
   - usar o comando **Ping -c 3  192.168.56.102** (este IP é da máquina alvo no caso o Metasploitable2)
   - Descobrir os serviços que estão ativos (enumeração) para isso executar o comando **Nmap -sV -p 21,22,80,454,139 192.168.56.102**
+    
     | Parâmetro	   |     Significado |
     |--------------|-----------------|
     | nmap	       | Executa o scanner de rede.|
@@ -38,6 +39,15 @@ de prevenção.
     |-p	           | Especifica quais portas serão verificadas. |
     |21,22,80,454,139	|Portas TCP selecionadas. |
     | 192.168.56.102 |	Endereço IP do dispositivo analisado. |
+
+    |Porta	| Protocolo|  Função |
+    |-------|----------|-------- |	
+    | 21	| FTP	   | Transferência de arquivos entre computadores e servidores. |
+    | 22	| SSH	   | Acesso remoto seguro a computadores e servidores. |
+    | 80	| HTTP	   | Acesso a sites e aplicações web sem criptografia HTTPS. |
+    | 445	| SMB	   | Compartilhamento de arquivos e impressoras, principalmente no Windows.|
+    | 139	| NetBIOS  | Comunicação e compartilhamento de arquivos em redes Windows, especialmente sistemas antigos.|
+
     
 ## 👨‍💻 Autor
 Desenvolvido por Claudio Salve.
