@@ -28,7 +28,15 @@ de prevenção.
   - Metasploitable2 - https://sourceforge.net/projects/metasploitable/
 
 ## 🕵️‍♂️ Execução do projeto
-
-- Baixar e Instalar Virtual Box Oracle - https://www.virtualbox.org/wiki/Downloads
+- Auditar um servidor Ftp visando identificar sua vulnerabilidade:
+  - usar o comando **Ping -c 3  192.168.56.102** (este IP é da máquina alvo no caso o Metasploitable2)
+  - Descobrir os serviços que estão ativos (enumeração) para isso executar o comando **Nmap -sV -p 21,22,80,454,139 192.168.56.102**
+    | Parâmetro	   |     Significado |
+    | nmap	       | Executa o scanner de rede.|
+    | -sV	         | Tenta identificar os serviços e suas versões.|
+    |-p	           | Especifica quais portas serão verificadas. |
+    |21,22,80,454,139	|Portas TCP selecionadas. |
+    | 192.168.56.102 |	Endereço IP do dispositivo analisado. |
+    
 ## 👨‍💻 Autor
 Desenvolvido por Claudio Salve.
