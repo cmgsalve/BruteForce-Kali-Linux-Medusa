@@ -48,6 +48,6 @@ de prevenção.
     | 445	| SMB	   | Compartilhamento de arquivos e impressoras, principalmente no Windows.|
     | 139	| NetBIOS  | Comunicação e compartilhamento de arquivos em redes Windows, especialmente sistemas antigos.|
 
-    
+    O resultado do **nmap** identificou que todas as portas exceto a 445 estão abertas.  
 ## 👨‍💻 Autor
 Desenvolvido por Claudio Salve.
