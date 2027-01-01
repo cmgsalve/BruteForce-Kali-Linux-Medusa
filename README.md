@@ -27,7 +27,7 @@ de prevenção.
   - Kali Linux - https://www.kali.org/get-kali/#kali-platforms
   - Metasploitable2 - https://sourceforge.net/projects/metasploitable/
 
-## 🕵️‍♂️ Configurar o Ambiente de teste
+## 🕵️‍♂️ Execução do projeto
 
 - Baixar e Instalar Virtual Box Oracle - https://www.virtualbox.org/wiki/Downloads
 ## 👨‍💻 Autor
