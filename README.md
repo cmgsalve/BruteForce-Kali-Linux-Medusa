@@ -37,7 +37,7 @@ de prevenção.
     | nmap	       | Executa o scanner de rede.|
     | -sV	         | Tenta identificar os serviços e suas versões.|
     |-p	           | Especifica quais portas serão verificadas. |
-    |21,22,80,454,139	|Portas TCP selecionadas. |
+    |21,22,80,454,139	|Portas TCP selecionadas. |    
     | 192.168.56.102 |	Endereço IP do dispositivo analisado. |
 
     |Porta	| Protocolo|  Função |
@@ -50,7 +50,16 @@ de prevenção.
 
     - O resultado do **nmap** identificou que todas as portas exceto a 445 estão abertas. Para confirmar que a porta 21 esta aberta executar:
       - **ftp 192.168.56.102**
-        - O comando **ftp** confirmou que a porta 21 está aberta, mas o login e a senha são desconhecidos. Neste caso um ataque de força bruta será necessário.
-
+        - O comando **ftp** confirmou que a porta 21 está aberta, mas o login e a senha são desconhecidos:
+        - 
+          Connected to 192.168.56.102.
+          220 (vsFTPd 2.3.4)
+          Name (192.168.56.102:claudio): 
+          331 Please specify the password.
+          Password:
+          
+      - Neste caso um ataque de força bruta será necessário.
+     
+      - 
 ## 👨‍💻 Autor
 Desenvolvido por Claudio Salve.
