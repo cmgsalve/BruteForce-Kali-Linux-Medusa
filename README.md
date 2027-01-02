@@ -50,7 +50,7 @@ de prevenção.
 
     - O resultado do **nmap** identificou que todas as portas exceto a 445 estão abertas. Para confirmar que a porta 21 esta aberta executar:
       - **ftp 192.168.56.102**
-        - O comando **ftp** confirmou que a porta 21 está aberta, mas o login e a senha são desconhecidos. Neste caso um ataque de força bruta.
+        - O comando **ftp** confirmou que a porta 21 está aberta, mas o login e a senha são desconhecidos. Neste caso um ataque de força bruta será necessário.
 
 ## 👨‍💻 Autor
 Desenvolvido por Claudio Salve.
