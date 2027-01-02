@@ -52,7 +52,7 @@ de prevenção.
       - **ftp 192.168.56.102** (IP do servidor a ser auditado)
         - O comando **ftp** confirmou que a porta 21 está aberta, mas o login e a senha são desconhecidos:
         - 
-              Connected to 192.168.56.102.|
+              Connected to 192.168.56.102.
               220 (vsFTPd 2.3.4)|
               **Name (192.168.56.102:claudio):** 
               331 Please specify the password. 
