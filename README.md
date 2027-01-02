@@ -48,6 +48,9 @@ de prevenção.
     | 445	| SMB	   | Compartilhamento de arquivos e impressoras, principalmente no Windows.|
     | 139	| NetBIOS  | Comunicação e compartilhamento de arquivos em redes Windows, especialmente sistemas antigos.|
 
-    O resultado do **nmap** identificou que todas as portas exceto a 445 estão abertas.  
+    O resultado do **nmap** identificou que todas as portas exceto a 445 estão abertas. Para confirmar que a porta 21 esta aberta executar:
+    **ftp 192.168.56.102**
+      O comando **ftp** confirmou que a porta 21 está aberta, mas o login e a senha são desconhecidos. Neste caso um ataque de força bruta.
+
 ## 👨‍💻 Autor
 Desenvolvido por Claudio Salve.
