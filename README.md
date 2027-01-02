@@ -49,14 +49,13 @@ de prevenção.
     | 139	| NetBIOS  | Comunicação e compartilhamento de arquivos em redes Windows, especialmente sistemas antigos.|
 
     - O resultado do **nmap** identificou que todas as portas exceto a 445 estão abertas. Para confirmar que a porta 21 esta aberta executar:
-      - **ftp 192.168.56.102**
+      - **ftp 192.168.56.102** (IP do servidor a ser auditado)
         - O comando **ftp** confirmou que a porta 21 está aberta, mas o login e a senha são desconhecidos:
-        - 
-            - Connected to 192.168.56.102.
-            - 220 (vsFTPd 2.3.4)
-            - **Name (192.168.56.102:claudio):**
-            - 331 Please specify the password.
-            - **Password:**
+             Connected to 192.168.56.102.
+             220 (vsFTPd 2.3.4)
+             **Name (192.168.56.102:claudio):**
+             331 Please specify the password.
+             **Password:**
           
       - Um ataque de força bruta será necessário para descobrir login e senha.
      
